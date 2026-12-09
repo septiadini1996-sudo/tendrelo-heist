@@ -1,3 +1,7 @@
+[![make.fun · superbot-heist-warmup-01](https://make.fun/badge/superbot-heist-warmup-01.svg)](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[![rank](https://make.fun/badge/superbot-heist-warmup-01/septiadini1996-sudo/tendrelo-heist/rank.svg)](https://make.fun/bounty/superbot-heist-warmup-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+[![reward](https://make.fun/badge/superbot-heist-warmup-01/septiadini1996-sudo/tendrelo-heist/reward.svg)](https://make.fun/bounty/superbot-heist-warmup-01?utm_source=github&utm_medium=readme&utm_campaign=superbot-heist-warmup-01)
+
 # tendrelo-heist
 
 Entry for the make.fun competition **superbot-heist-warmup-01**: a Node 22 program (`main.ts`) that takes tiers 1 to 3 of the fictional Tendrelo vault over its HTTP API and claims each private key.
